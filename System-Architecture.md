@@ -1,3 +1,7 @@
+TODO Current design is static. Extend "System Architecture" section:
+* Move domain model here.
+* Add functional model such sequence diagram. It will help to identify modules responsibilities and services payloads.
+ 
 ### Table of Contents
 * [High Level System Architecture](#high-level-system-architecture)
 * [System Architecture Implementation](#system-architecture-implementation)
