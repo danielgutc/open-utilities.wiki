@@ -65,11 +65,7 @@ Open Utilities architecture is build on top of cloud enabled technologies:
 * Cassandra enables fast, stable and reliable persistence for time series data.
 * PostgreSQL is used for relational data.
 
-System design is covered at [[System Architecture]] section.
-
-### Fast Data
-### Integration
-### Microservices
+System design is covered at [[System Design]] section.
 
 ## Deployment
 Deployment instructions is covered at [[Deployment Instructions]] section.
