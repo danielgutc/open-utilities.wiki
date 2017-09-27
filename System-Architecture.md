@@ -1,6 +1,4 @@
-TODO Current design is focused on the system structure (static). It must be extended to cover:
-* Move domain model (still structure).
-* Add behavior model. It will help to identify modules responsibilities and services payloads.
+TODO Current design is focused on the system structure (static) and it must be extended to cover behavior model where it is possible to see how the business processes are resolved in the system. It will also help to identify modules responsibilities and services payloads.
 
 ### Table of Contents
 * [High Level System Architecture](#high-level-system-architecture)
