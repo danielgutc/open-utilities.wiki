@@ -55,12 +55,12 @@ Detailed component description is provided at [[OU Processing]].
 TODO
 Detailed component description is provided at [[OU Integration]].
 
-#Detailed Components Diagram
+# Detailed Components Diagram
 
 Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
 ![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
 
-#Data Flow
+# Data Flow
 
 Next diagram depicts full data flow through the system, from the third party components that collect the data until it is available in the UI dashboards.
 ![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/data_workflow.png)
