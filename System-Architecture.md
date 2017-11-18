@@ -32,7 +32,6 @@ Data is stored using 3  solutions:
 **Detailed components diagram**
 
 Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
 
 **Data Flow**
 
