@@ -9,4 +9,4 @@ MDM covers aspects related to collection, validation, analysis and all operation
 AM groups all services related to the maintenance of all elements that conforms the network modeled in the application and their relations, from meters to usage points, transformer stations, seals, etc.
 
 # Application Services Management
-ASM orchestrates the microservices and acts as API Gateway for Spark processing jobs and integration services.
+ASM orchestrates the microservices and acts as API Gateway and facade for Spark processing jobs and integration services.
