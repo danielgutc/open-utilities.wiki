@@ -14,7 +14,6 @@
 
 Open Utilities is implemented using well known big data technologies and ready to be implemented in the cloud, either private, public or hybrid.
 
-TODO Add missing relation between backend and Kafka.
 ![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/architecture_implementation.png)
 The solution is divided in 5 components:
 * OU Web Interface, allows aggregated data maintenance, analytic tools, dashboards, etc.
