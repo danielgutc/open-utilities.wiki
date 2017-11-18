@@ -5,6 +5,8 @@
    * [OU Backend Services](#ou-backend-services)
    * [OU Processing (Spark)](#ou-processing-spark)
    * [OU Integration (SCDF)](#ou-integration-scdf)
+* [Detailed Components Diagram](#detailed-components-diagram)
+* [Data Flow](#data-flow)
 
 # High Level System Architecture
 ![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/architecture.png)
@@ -29,26 +31,6 @@ Data is stored using 3  solutions:
 * PostgreSQL, to store relational master data (usage points, meters, channels, etc). 
 * Cassandra, to store time series readings data.
 
-**Detailed components diagram**
-
-Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
-
-**Data Flow**
-
-Next diagram depicts full data flow through the system, from the third party components that collect the data until it is available in the UI dashboards.
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/data_workflow.png)
-
-1. Unstructured and semi-structured data is collected from disparate sources and normalized into semi-structured format. Data is available via WS, local files, ftp, etc and can be pulled from sources or pushed by them.
-2. Semi-structured data is placed in Kafka queues (staging).
-3. Spark Processing services collect the data using stream services. As result, data is verified, validated, analyzed and assigned to specific master data in a structured way. Spark services can also use Kafka to create reactive pipelines.
-4. Some Spark jobs may require master data to fulfill their functionality.
-5. Spark jobs may need historical meter data to fulfill their functionality. The result of processing is written in Cassandra.
-6. Master data is managed via backend microservices (Reference Data Centralization pattern).
-7. Meter data is accessed via backend microservices.
-8. Data is exposed to the UI, that also provides CRUD features and data collection management. From architecture point of view, the UI also acts as API Gatway for all UI device types.
-9. Backend microservices can use Kafka for reactive programming and event oriented architecture. They also can push structured meter data provided from UI.
-
 ## OU Web Interface
 TODO
 Detailed component description is provided at [[OU Web Interface]].
@@ -72,3 +54,23 @@ Detailed component description is provided at [[OU Processing]].
 ## OU Integration (SCDF)
 TODO
 Detailed component description is provided at [[OU Integration]].
+
+#Detailed Components Diagram
+
+Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
+![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
+
+#Data Flow
+
+Next diagram depicts full data flow through the system, from the third party components that collect the data until it is available in the UI dashboards.
+![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/data_workflow.png)
+
+1. Unstructured and semi-structured data is collected from disparate sources and normalized into semi-structured format. Data is available via WS, local files, ftp, etc and can be pulled from sources or pushed by them.
+2. Semi-structured data is placed in Kafka queues (staging).
+3. Spark Processing services collect the data using stream services. As result, data is verified, validated, analyzed and assigned to specific master data in a structured way. Spark services can also use Kafka to create reactive pipelines.
+4. Some Spark jobs may require master data to fulfill their functionality.
+5. Spark jobs may need historical meter data to fulfill their functionality. The result of processing is written in Cassandra.
+6. Master data is managed via backend microservices (Reference Data Centralization pattern).
+7. Meter data is accessed via backend microservices.
+8. Data is exposed to the UI, that also provides CRUD features and data collection management. From architecture point of view, the UI also acts as API Gatway for all UI device types.
+9. Backend microservices can use Kafka for reactive programming and event oriented architecture. They also can push structured meter data provided from UI.
