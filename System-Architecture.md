@@ -23,12 +23,16 @@ The solution is divided in 5 components:
 * Spring Cloud Data Flow, used for integration streaming services (data loading).
 * Hazelcast, to cache master complex data where required for fast processing.
 
-TODO Split backend services
+Scalability and data consistency is achieved via 2 main design patterns: event sourcing and data immutability.
 
 Data is stored using 3  solutions:
 * Kafka, as staging step during fast data acquisition and as infrastructure for reactive/streaming architecture support.
 * PostgreSQL, to store relational master data (usage points, meters, channels, etc). 
 * Cassandra, to store time series readings data.
+
+**Detailed components diagram**
+Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
+![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
 
 **Data Flow**
 
