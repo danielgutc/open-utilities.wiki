@@ -24,7 +24,7 @@ The solution is divided in 5 components:
 * Spring Cloud Data Flow, used for integration streaming services (data loading).
 * Hazelcast, to cache master complex data where required for fast processing.
 
-Scalability and data consistency is achieved via 2 main design patterns: event sourcing and data immutability.
+Scalability and data consistency is achieved via 3 main design patterns: event sourcing, idempotent operations and data immutability.
 
 Data is stored using 3  solutions:
 * Kafka, as staging step during fast data acquisition and as infrastructure for reactive/streaming architecture support.
