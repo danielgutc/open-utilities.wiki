@@ -36,7 +36,7 @@ There are 3 main elements that conforms Open Utilities domain:
 The domain is explained in more details at [[Domain]].
 
 ### Meter data
-Readings represent data measured by devices such sensors or electric, water or gas meters. There are different types of data, including but not limited to: 
+Readings represent time series data measured by devices such sensors or electric, water or gas meters. There are different types of data, including but not limited to: 
 * Profile interval and register cumulative readings. This type of readings are always incremental and are kept in physical registers in the remote devices.
 * Profile non-cumulative readings. They can represent, for instance, consumption for the time interval related to its previous reading or power load.
 * Events obtained from metering network element's including results of command executions and outage/restoration events.
