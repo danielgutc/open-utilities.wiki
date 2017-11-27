@@ -1,3 +1,5 @@
+There is 2 kind of data collected by the system as part of the ETL process: master data and meter data. Master data corresponds to the entities that participate in the business logic while meter data is represent the events produced by such master data, mainly meters.
+  
 # Meter Data Collection
 One of the primary functions of Open Utilities is to manage vast number of different meter readings. 
 The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored in DDS already structured and normalized and waiting for VEE process. This process is called Meter Data Collection and Guiding.
