@@ -1,5 +1,5 @@
 One of the primary functions of Open Utilities is to manage vast number of different meter readings. 
-The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored and in database, already structured and normalized. This process is called Meter Data Collection.
+The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored and in database already structured and normalized, and where they await for VEE process. This process is called Meter Data Collection.
 
 TODO Add diagrams
 
