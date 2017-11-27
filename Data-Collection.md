@@ -3,7 +3,7 @@ The system retrieves meter data based on predefined schedules (hour, day, month)
 
 TODO Add diagrams
 
-Meter data collection is implemented by  [processing guiding](OU-processing#guiding).
+Meter data collection is implemented by [integration collection](OU-Integration#collection) and [processing guiding](OU-processing#guiding).
 
 ## Syntactic Validation
 Purpose of Syntactic check is to establish if the received meter data (meter readings or events) have a valid data structure.
@@ -13,6 +13,7 @@ Syntactic validation validates that:
 * Check sum provided equals to calculated, if exists.
 
 TODO Add Master Data collection
+
 TODO Complete with more details
 
 ## Semantic Validation
