@@ -1,7 +1,7 @@
 - [[Home]]
 - [[System Functionality]]
+   - [[Master Data Management]]   
    - [[Data Collection]]
-   - [[Master Data Management]]
    - [[Data Analysis]]
       - [[Readings Validations]]
       - [[Derived Usages Validations]]
