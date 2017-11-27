@@ -1,13 +1,15 @@
-There is 2 kind of data collected by the system as part of the ETL process: master data and meter data. Master data corresponds to the entities that participate in the business logic while meter data is represent the events produced by such master data, mainly meters.
+There are two type of data collected by the system as part of the ETL process: master data and meter data. Master data corresponds to the entities that participate in the business logic while meter data represent the events produced by such master data, mainly meters.
   
 # Meter Data Collection
 One of the primary functions of Open Utilities is to manage vast number of different meter readings. 
-The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored in DDS already structured, translated (via dictionaries) and waiting for VEE process. This process is called Meter Data Collection and Guiding.
+The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored in DDS (with certain level of denormalization) already structured, consolidated and waiting for VEE process. This process is called Meter Data Collection and Guiding.
 
 TODO Add diagrams
 
 Meter data collection is implemented by [integration collection](OU-Integration#collection) and [processing guiding](OU-processing#guiding).
 
+## Collection from multiple sources
+Meter data can be collected from disparate sources and using different protocols. Therefore, the first step during meter data synchronization is the data extraction using Web Services, hot folders, etc and placing it into staging structures.
 
 ## Syntactic Validation
 Purpose of Syntactic check is to establish if the received meter data (meter readings or events) have a valid data structure.
