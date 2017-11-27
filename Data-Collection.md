@@ -1,3 +1,4 @@
+# Meter Data Collection
 One of the primary functions of Open Utilities is to manage vast number of different meter readings. 
 The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (ETL process). Once readings and/or events are validated, they are stored in DDS already structured and normalized and waiting for VEE process. This process is called Meter Data Collection and Guiding.
 
@@ -5,14 +6,13 @@ TODO Add diagrams
 
 Meter data collection is implemented by [integration collection](OU-Integration#collection) and [processing guiding](OU-processing#guiding).
 
+
 ## Syntactic Validation
 Purpose of Syntactic check is to establish if the received meter data (meter readings or events) have a valid data structure.
 Syntactic validation validates that:
 * Record and fields are consistent with format specification.
 * Mandatory fields are populated.
 * Check sum provided equals to calculated, if exists.
-
-TODO Add Master Data collection
 
 TODO Complete with more details
 
@@ -26,3 +26,6 @@ As result of the semantic validation, the readings or events are normalized, gui
 
 TODO Complete with more details
 
+# Master Data collection
+
+TODO
