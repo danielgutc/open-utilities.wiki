@@ -24,12 +24,12 @@ The solution is divided in 5 components:
 * Spring Cloud Data Flow, used for integration streaming services (data loading).
 * Hazelcast, to cache master complex data where required for fast processing.
 
-Scalability and data consistency is achieved via 3 main design patterns: event sourcing, idempotent operations and data immutability.
+Scalability and data consistency is achieved via 2 main design patterns: event sourcing and idempotent operations.
 
 Data is stored using 3  solutions:
 * Kafka, as staging step during fast data acquisition and as infrastructure for reactive/streaming architecture support.
-* PostgreSQL, to store relational master data (usage points, meters, channels, etc). 
-* Cassandra, to store time series readings data.
+* PostgreSQL, to store relational master data (usage points, meters, channels, etc) in a NDS fashion. Data is immutable and changes in this data is always inserted using date ranges.
+* Cassandra, to store time series readings data in a DDS fashion. Data is immutable and versioned.
 
 ## OU Web Interface
 TODO
