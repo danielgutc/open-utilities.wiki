@@ -2,7 +2,7 @@ There are two type of data collected by the system as part of the ETL process: m
   
 # Meter Data Collection
 One of the primary functions of Open Utilities is to manage vast number of different meter readings. 
-The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (data cleansing during ETL process). Once readings and/or events are validated, they are stored in DDS (star schema, with certain level of denormalization) already structured, consolidated and waiting for VEE process. This process is called Meter Data Collection and Guiding.
+The system retrieves meter data based on predefined schedules (hour, day, month) and validates their syntactic structure and their semantics (data cleansing during ETL process). Once readings and/or events are validated, they are stored in DDS (star schema, with certain level of denormalization) already structured, normalized (using dictionaries) and waiting for VEE process. This process is called Meter Data Collection and Guiding.
 
 TODO Add diagrams
 
