@@ -9,7 +9,7 @@
 
 # Open Utilities Overview
 
-Open Utilities is a complete Data Analytic tool for Utilities companies, with grid/data management and derived data calculation capabilities. It provides OLAP (analytics, reporting, data mining) and OLTP (billing determinants calculation, master data management, readings collection) functionality.
+Open Utilities is a complete Data Analytic tool for Utilities companies, with grid/data management and derived data calculation capabilities. It provides reporting, OLAP and data mining capabilities together OLTP (billing determinants calculation, master data management, readings collection) functionality.
 
 Potential customers of this tool are generation, transmission and distribution companies in the Utilities sector or big customers such fabrics, willing to analyze their consumption for optimization purposes.
 
