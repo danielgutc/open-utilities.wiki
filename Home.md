@@ -45,10 +45,10 @@ Open Utilities collects meter data from AMR/AMM systems via specific integration
 
 # System Overview
 ## Functionality 
-Open Utilities solution features can be divided in 4 areas:
+Open Utilities solution features can be divided in several areas:
 * Readings/events collection, transformation and validation from Metering Systems (AMR/AMM) and other external systems.
 * Master data collection and maintenance. Master data represents all elements that compose an utilities grid, from generation to suppliers elements, considering meters and usage points the main domain entities.
-* Descriptive and predictive data analytics, that is used to to study customers behavior and to allow estimations of consumption and load curves.
+* Descriptive and predictive data analytics, that is used to to study customers behavior and to allow estimations of consumption, load curves, generation forecasts.
 * Calculation of derived data such users consumption (deltas between cumulative readings), losses, virtual consumption for group of usage points, etc. 
 
 Detailed functionality description is placed at [[System Functionality]].
