@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Open Utilities Overview](#open-utilities-overview)
-* [Core Concepts](#core-concepts)
+* [Utility Core Concepts](#utility-core-concepts)
 * [System Overview](#system-overview)
    * [Functionality](#functionality)
    * [Design](#design)
@@ -15,7 +15,7 @@ Potential customers of this tool are generation, transmission and distribution c
 
 Open Utilities is build using Big Data, cloud and scalable technologies: DC/OS Mesos, Docker, Spark, SCDF, Kafka, Cassandra.
 
-## Core Concepts
+## Utility Core Concepts
 TODO Introduction
 
 ### Introduction to Utilities Ecosystem
