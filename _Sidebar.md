@@ -12,7 +12,7 @@
    - [[Derived Data Calculation]]
 - [[System Design]]
    - [[Domain]]
-   - [[Business Processes]]
+   - [[Functional Design]]
    - [[System Architecture]]
       - [[OU Web Interface]]
       - [[OU Backend Services]]
