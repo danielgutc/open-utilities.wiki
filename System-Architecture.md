@@ -72,5 +72,5 @@ Next diagram depicts full data flow through the system, from the third party com
 5. Spark jobs may need historical meter data to fulfill their functionality. The result of processing is written in Cassandra in DDS.
 6. Master data is managed via backend microservices (Reference Data Centralization pattern). It is stored in a NDS.
 7. Meter data is accessed via backend microservices.
-8. Data is exposed to the UI, that also provides CRUD features and data collection management. From architecture point of view, the UI also acts as API Gatway for all UI device types.
+8. Data is exposed to the UI, that also provides CRUD features and data collection management. From architecture point of view, the UI also acts as Facade for all UI device types.
 9. Backend microservices can use Kafka for reactive programming and event oriented architecture. They also can push structured meter data provided from UI.
