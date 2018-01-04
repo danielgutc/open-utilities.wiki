@@ -1,4 +1,9 @@
-# Deployment on DC/OS environment
-TODO Add deployment instructions on DC/OS
-
-# Deployment on VM
+# DC/OS Test Environment
+## Host Configuration
+## Private Docker Registry
+## DC/OS cluster
+### NFS
+# Single VM for Development
+# Continuous Integration
+# Development Environment
+ 
