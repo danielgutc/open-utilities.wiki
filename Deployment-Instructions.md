@@ -53,8 +53,6 @@ Each slave must be configured with a NFS remote storage, which is used to persis
 ```
 yum -y install java nfs-utils
 ```
-Note: as workaround, disable the network adapter #1 (NAT) and create a new one 'Bridge' to allow access to internet. This change must be undone once the packages are installed. TODO configure 'Bridge' with proper routes to allow this configuration running DC/OS.
-
 Once NFS client is installed, the the NFS mount is configured.
 ```
 echo '192.168.65.1:/opt/DataCenter/nfs /mnt/nfs nfs rsize=8192,wsize=8192,timeo=14,intr' >> /etc/fstab
