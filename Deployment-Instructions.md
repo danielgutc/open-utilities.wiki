@@ -67,7 +67,7 @@ mount /mnt/nfs
 
 It is required to install the self signed certificates in order to use the private registry. For that purpose, a new folder with the name of the private repository is created and copy the certificate files. During the installation process the files can be available in the shared NFS remote folder..
 ```
-mkdir /etc/docker/certs.d/vhs-registry:5000
+mkdir -p /etc/docker/certs.d/vhs-registry:5000
 cp /mnt/nfs/certs/vhs-registry.crt /etc/docker/certs.d/vhs-registry:5000/ca.crt
 ```
 Also, the CA file must be installed at OS level and Docker must be restarted.
