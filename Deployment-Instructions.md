@@ -62,7 +62,7 @@ And mount folder created.
 mkdir -p /mnt/nfs
 ```
 
-It is required to install the self signed certificates in order to use the private registry. For that purpose, it is requeried to create a new folder with the name of the private repository and copy the certificate files. During the installation process the files can be available in the shared NFS remote folder..
+It is required to install the self signed certificates in order to use the private registry. For that purpose, a new folder with the name of the private repository is created and copy the certificate files. During the installation process the files can be available in the shared NFS remote folder..
 ```
 mkdir /etc/docker/certs.d/vhs-registry:5000
 cp /mnt/nfs/certs/vhs-registry.crt /etc/docker/certs.d/vhs-registry:5000/ca.crt
