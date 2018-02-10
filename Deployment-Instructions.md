@@ -53,6 +53,8 @@ Each slave must be configured with a NFS remote storage, which is used to persis
 ```
 yum -y install java nfs-utils
 ```
+Note: as workaround, change the network adapter #2 from 'Host-Only' to 'Bridge' to allow access to internet. This change must be undone once the packages are installed. TODO configure 'Bridge' with proper routes to allow this configuration running DC/OS.
+
 Once NFS client is installed, the the NFS mount is configured.
 ```
 echo '192.168.65.1:/opt/DataCenter/nfs /mnt/nfs nfs rsize=8192,wsize=8192,timeo=14,intr' >> /etc/fstab
@@ -60,6 +62,7 @@ echo '192.168.65.1:/opt/DataCenter/nfs /mnt/nfs nfs rsize=8192,wsize=8192,timeo=
 And mount folder created.
 ```
 mkdir -p /mnt/nfs
+moun /mnt/nfs
 ```
 
 It is required to install the self signed certificates in order to use the private registry. For that purpose, a new folder with the name of the private repository is created and copy the certificate files. During the installation process the files can be available in the shared NFS remote folder..
@@ -74,6 +77,7 @@ cp /mnt/nfs/certs/dgcCA.crt /etc/pki/ca-trust/source/anchors/
 update-ca-trust extract
 systemctl restart docker
 ```
+These instructions must be executed in all private nodes and the public one.
 
 # Single VM for Development
 # Continuous Integration
