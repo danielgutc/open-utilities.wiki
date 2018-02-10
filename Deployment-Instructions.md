@@ -62,7 +62,7 @@ echo '192.168.65.1:/opt/DataCenter/nfs /mnt/nfs nfs rsize=8192,wsize=8192,timeo=
 And mount folder created.
 ```
 mkdir -p /mnt/nfs
-moun /mnt/nfs
+mount /mnt/nfs
 ```
 
 It is required to install the self signed certificates in order to use the private registry. For that purpose, a new folder with the name of the private repository is created and copy the certificate files. During the installation process the files can be available in the shared NFS remote folder..
