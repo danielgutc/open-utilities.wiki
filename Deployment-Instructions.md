@@ -77,6 +77,10 @@ cp /mnt/nfs/certs/dgcCA.crt /etc/pki/ca-trust/source/anchors/
 update-ca-trust extract
 systemctl restart docker
 ```
+Finally, add the private repository IP to the hosts file
+```
+echo  '192.168.xxx.xxx vhs-registry' >> /etc/hosts
+```
 These instructions must be executed in all private nodes and the public one.
 
 # Single VM for Development
