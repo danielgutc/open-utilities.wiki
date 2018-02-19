@@ -1,7 +1,7 @@
 # Single VM for Development
 TODO
 # Continuous Integration
-The Continuous Integration server holds all the services required for building, registering and deploying the artifacts required for the platform. It is composed by a well known DevOps tools:
+The Continuous Integration server holds all the services required for building, registering and deploying the artifacts required for the platform. It is composed by a well known set of DevOps tools:
 * Jenkins, for continuous integration and delivery
 * Docker private registry, to store docker images
 * Docker registry web interface, to manage the private images.
@@ -58,6 +58,11 @@ Install Jenkins using portainer ensuring that:
 TODO Provide the command line to run Jenkins as required.
 ```
 TODO Instructions to configure Jenkins jobs. 
+
+Finally, install httpd service. It will be used to provide the artifacts to Spark jobs.
+```
+TODO Provide the command line to run httpd as required.
+```
 
 # Development Environment
 TODO
