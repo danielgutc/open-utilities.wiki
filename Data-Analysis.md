@@ -1,9 +1,9 @@
 Open Utilities analysis features can be classified in several areas attending they purpose:
 * Validation of readings against previous ones in order to determine anomalous situations such peaks, dips, missing readings, etc.
-* Validation of Derived Usages in order to determine anomalous situations that can involve more than one type of them.
+* Validation of Derived Usages in order to determine anomalous situations that can involve gropus of them. For instance, users with AE consumption and no RE registered can raise alarms.
 * Descriptive analysis of readings to determine users and groups behaviour such load curve.
 * Totalization and calculation of differences between predefined set of UPs and readings. For instance, this kind of analysis can help identifying losses in distribution networks.
-* Predictive analysis such Energy Balance estimation for full year or DUs estimation for specific UPs.
+* Predictive analysis such Energy Balance estimation for full year based on linear regressions or DUs estimation for specific UPs.
 
 Despite Open Utilities is able to support Big Data Analysis approach, all the analysis defined in this section can be considered as traditional BI due the fact that:
 * All input data is structured.
