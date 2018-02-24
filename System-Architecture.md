@@ -9,14 +9,14 @@
 * [Data Flow](#data-flow)
 
 # High Level System Architecture
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/architecture.png)
+![](http://dgutc.ddns.net:9081/git-wiki/images/architecture.png)
 *Represents all jobs related to analysis such load curve analysis.
 
 # System Architecture Implementation
 
 Open Utilities is implemented using well known big data technologies and ready to be implemented in the cloud, either private, public or hybrid.
 
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/architecture_implementation_2.png)
+![](http://dgutc.ddns.net:9081/git-wiki/images/architecture_implementation_2.png)
 The solution is divided in 5 components:
 * OU Web Interface, allows aggregated data maintenance, analytic tools, dashboards, etc.
 * OU Backend, exposes services used by the frontend and acts as gateway to Spark and SCDF services. It follows microservices architecture.
@@ -58,12 +58,12 @@ Detailed component description is provided at [[OU Integration]].
 # Detailed Components Diagram
 
 Next diagram displays services and their dependencies. Kafka has not been included in the diagram in order to simplify it.
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/components_diagram.jpg)
+![](http://dgutc.ddns.net:9081/git-wiki/images/components_diagram.jpg)
 
 # Data Flow
 
 Next diagram depicts full data flow through the system, from the third party components that collect the data until it is available in the UI dashboards.
-![](https://s3.eu-central-1.amazonaws.com/open-utilities/wiki-images/data_workflow.png)
+![](http://dgutc.ddns.net:9081/git-wiki/images/data_workflow.png)
 
 1. Unstructured and semi-structured data is collected from disparate sources and normalized into semi-structured format. Data is available via WS, local files, ftp, etc and can be pulled from sources or pushed by them.
 2. Semi-structured data is placed in Kafka queues (staging).
