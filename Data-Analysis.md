@@ -10,10 +10,10 @@ Despite Open Utilities is able to support Big Data Analysis approach, all the an
 * It provides answers to specific questions.
 
 In any case, Open Utilities supports common Big Data Analysis features such:
-* Elimination of ETL process.
 * Drill-down, enables a detailed view of the data of interest by focusing on data subset from the summarized view.
 * Filtering, helps focus on a particular set of data by filtering away the data that is not of interest.
 * Roll-up, groups data across multiple categories to show subtotals and totals.
+* What-if analysis, enabling factors to be changed.
 
 ## Readings Validations
 TODO
