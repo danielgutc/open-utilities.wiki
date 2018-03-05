@@ -9,9 +9,9 @@
 
 # Open Utilities Overview
 
-Open Utilities is a complete Data Analytic tool for Utilities companies, with grid/data management and derived data calculation capabilities. It provides BI such reporting, OLAP and data mining capabilities together OLTP (billing determinants calculation, master data management, manual readings collection) functionality. It can be considered a Data Warehouse where data can be manipulated and doesn't have to be aligned with the source systems.
+Open Utilities is a complete Data Analytic tool for Utilities companies, with grid/data management and derived data calculation capabilities. It provides BI features such reporting, (R)OLAP and data mining capabilities together OLTP (billing determinants calculation, master data management, manual readings collection) functionality. It can be considered a Data Warehouse where data can be manipulated and doesn't have to be aligned with the source systems.
 
-Potential customers of this tool are generation, transmission and distribution companies in the Utilities sector or big customers such fabrics, willing to analyze their consumption for optimization purposes.
+Potential customers of this tool are generation, transmission and distribution companies in the Utilities sector or big customers such fabrics, willing to analyze their consumption for optimization purposes and to plan production changes from electricity consumption point of view.
 
 Open Utilities is build using Big Data, cloud and scalable technologies: DC/OS Mesos, Docker, Spark, SCDF, Kafka, Cassandra.
 
