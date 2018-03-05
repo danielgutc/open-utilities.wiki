@@ -13,7 +13,7 @@ Open Utilities is a complete Data Analytic tool for Utilities companies, with gr
 
 Potential customers of this tool are generation, transmission and distribution companies in the Utilities sector or big customers such fabrics, willing to analyze their consumption for optimization purposes and to plan production changes from electricity consumption point of view.
 
-Open Utilities is build using Big Data, cloud and scalable technologies: DC/OS Mesos, Docker, Spark, SCDF, Kafka, Cassandra.
+Open Utilities is build using Big Data, cloud and scalable technologies: DC/OS Mesos, Docker, Spark, SCDF, Kafka, Cassandra and Hazelcast.
 
 ## Utility Core Concepts
 TODO Introduction
