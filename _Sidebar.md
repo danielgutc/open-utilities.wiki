@@ -10,6 +10,7 @@
       - [[Balance Consumption Calculation]]
       - [[Distribution losses]]
    - [[Derived Data Calculation]]
+   - [[UI/UX]]
 - [[System Design]]
    - [[Domain]]
    - [[Functional Design]]
