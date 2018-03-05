@@ -1,6 +1,6 @@
 - [[Home]]
-- [[System Functionality]]
-   - [[Master Data Management]]   
+- [[System Specifications]]
+   - [[Master Data Management]]
    - [[Data Collection]]
    - [[Data Analysis]]
       - [[Readings Validations]]
