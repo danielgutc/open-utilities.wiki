@@ -48,7 +48,7 @@ $ docker run -d -p 5000:5000 --name registry -v `pwd`/certs:/certs -v /mnt/nfs/r
 ```
 Install registry web tool.
 ```
-docker run -d -p 5001:8080 --name registry-web -e REGISTRY_URL=https://vhs-registry:5000/v2 -e REGISTRY_NAME=vhs-registry -e REGISTRY_TRUST_ANY_SSL=true hyper/docker-registry-web
+docker run -d -p 5001:8080 --add-host vhs-registry:192.168.0.17 --name registry-web -e REGISTRY_URL=https://vhs-registry:5000/v2 -e REGISTRY_NAME=vhs-registry -e REGISTRY_TRUST_ANY_SSL=true hyper/docker-registry-web
 ```
 Install Jenkins using portainer ensuring that:
 * /var/docker_home is mapped to a persistent storage
