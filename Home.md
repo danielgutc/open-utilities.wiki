@@ -31,7 +31,7 @@ There are 3 main elements that conforms Open Utilities domain:
    * Readings channel, to store billing, daily, instantaneous or profile readings. Readings measured by physical meters are placed in these channels after being validated during the collection process.
    * Derived channel, to store data inferred from readings such deltas between readings (consumption, billing determinants), relation between measured readings (cosFi, technical losses calculation) and any other result of operating with readings.
 
-![](http://dgutc.ddns.net:9081/git-wiki/images/ou_basic_domain.png)
+![](https://github.com/danielgutc/open-utilities/raw/develop/images/ou_basic_domain.png)
 
 The domain is explained in more details at [[Domain]].
 
